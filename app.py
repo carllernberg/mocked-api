@@ -18,7 +18,7 @@ async def hello(x_api_key: str = Header(None)):
     if x_api_key == INTERNAL_SECRET_KEY:
         return {
             "status": "success", 
-            "message": "Welcome in! You have passed both WSO2 and Python security."
+            "message": "Welcome in!"
         }
     else:
         # Returns a 401 error if the key is wrong or missing
